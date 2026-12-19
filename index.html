@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ankit Reddy Driver Services</title>
+<meta name="claude:search" content="A one-page website for a driver service in Hyderabad. An experienced driver drives the customer's own car. The page lists services, experience and languages, and has call and WhatsApp booking buttons and a small booking form. Bright yellow and dark blue with an illustrated car on a city road.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&family=Noto+Sans+Telugu:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8e1,#10182b);--ink:light-dark(#14213d,#f4f1e8);--sun:#ffcc29;--blue:#14213d;--red:#e63946;--card:light-dark(#ffffff,#1a2540);--line:light-dark(#ecdfb6,#2a3656)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,5vw,40px);margin-bottom:20px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--blue);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
+nav b{font-family:Archivo;font-size:19px}
+nav div{display:flex;gap:18px;flex-wrap:wrap}
+nav div a{text-decoration:none;opacity:.9}
+</style>
+<nav><div class="wrap"><b>Ankit Reddy Driver Services</b><div><a href="#services">Services</a><a href="#about">About</a><a href="#book">Book</a></div></div></nav>
+
+<style>
+.hero{background:var(--sun);color:var(--blue)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center;padding-top:44px;padding-bottom:44px}
+.hero h1{font-size:clamp(36px,6vw,56px);font-weight:800}
+.hero .te{font-family:'Noto Sans Telugu',sans-serif;font-size:20px;margin:12px 0 4px}
+.hero p{font-size:18px;max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.call{background:var(--blue);color:#fff}.wa{background:#fff;color:var(--blue)}
+.num{margin-top:10px;font-weight:600}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{order:-1}}
+</style>
+<header class="hero"><div class="wrap">
+ <div>
+  <h1>A trusted driver for your own car in Hyderabad</h1>
+  <div class="te">మీ కారు, మా సురక్షిత డ్రైవింగ్</div>
+  <p>Babu has 15 years of driving experience. He drives any type of car and speaks Telugu and English. You relax, he drives.</p>
+  <div class="cta"><a class="btn call" id="callBtn" href="#">Call now</a><a class="btn wa" id="waBtn" href="#">Book on WhatsApp</a></div>
+  <div class="num" id="numText"></div>
+ </div>
+ <svg viewBox="0 0 600 380" role="img" aria-label="Illustration of a car driving on a road in front of the Hyderabad skyline with the Charminar">
+  <circle cx="470" cy="90" r="46" fill="#fff3b0"/>
+  <g fill="#e8b400">
+   <rect x="40" y="150" width="60" height="120"/><rect x="110" y="120" width="44" height="150"/><rect x="420" y="140" width="56" height="130"/><rect x="486" y="170" width="70" height="100"/>
+   <rect x="228" y="150" width="144" height="120"/>
+   <rect x="222" y="90" width="18" height="180"/><rect x="360" y="90" width="18" height="180"/>
+   <rect x="240" y="120" width="120" height="14"/>
+   <path d="M222 90 q9-30 18 0zM360 90 q9-30 18 0z"/>
+   <path d="M270 270 v-60 a30 30 0 0 1 60 0 v60z" fill="#ffcc29"/>
+  </g>
+  <rect x="0" y="270" width="600" height="110" fill="#14213d"/>
+  <g fill="#ffcc29"><rect x="20" y="322" width="60" height="8" rx="4"/><rect x="140" y="322" width="60" height="8" rx="4"/><rect x="260" y="322" width="60" height="8" rx="4"/><rect x="380" y="322" width="60" height="8" rx="4"/><rect x="500" y="322" width="60" height="8" rx="4"/></g>
+  <g transform="translate(150 218)">
+   <path d="M20 70 q-4-30 30-34 l50-30 q14-8 34-8 h90 q24 0 40 14 l34 26 q40 4 48 22 l4 20 q0 10-10 10 h-310 q-10 0-10-10z" fill="#e63946"/>
+   <path d="M112 12 h46 v34 h-90z M170 12 h52 q14 0 26 10 l28 24 h-106z" fill="#cfe8ff"/>
+   <circle cx="88" cy="84" r="26" fill="#0b1326"/><circle cx="88" cy="84" r="11" fill="#c9ced8"/>
+   <circle cx="272" cy="84" r="26" fill="#0b1326"/><circle cx="272" cy="84" r="11" fill="#c9ced8"/>
+   <rect x="326" y="50" width="16" height="10" rx="3" fill="#fff3b0"/>
+  </g>
+ </svg>
+</div></header>
+
+<style>
+.stats{background:var(--blue);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-top:26px;padding-bottom:26px;text-align:center}
+.stats b{display:block;font-family:Archivo;font-size:clamp(30px,6vw,46px);color:var(--sun)}
+.stats span{font-size:15px}
+</style>
+<section class="stats"><div class="wrap">
+ <div><b>15 yrs</b><span>driving experience</span></div>
+ <div><b>All cars</b><span>hatchback, sedan, SUV</span></div>
+ <div><b>2</b><span>languages: Telugu and English</span></div>
+</div></section>
+
+<style>
+#services{padding:56px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.svc h3{font-size:21px;margin-bottom:8px}
+.svc svg{width:40px;height:40px;margin-bottom:10px}
+</style>
+<section id="services"><div class="wrap">
+ <h2>How Babu can help</h2>
+ <div class="grid" id="svcGrid"></div>
+</div></section>
+
+<style>
+#about{background:var(--sun);color:var(--blue);padding:56px 0}
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+#about ul{margin:0;padding-left:20px;font-size:17px}
+#about li{margin-bottom:8px}
+@media(max-width:760px){#about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap">
+ <div><h2>Meet Babu</h2><p style="font-size:18px;margin:0">Babu is a professional driver based in Hyderabad. For 15 years he has driven families, business people and travellers safely to where they need to go. You keep your own car, and he takes the wheel.</p></div>
+ <ul>
+  <li>15 years of safe driving</li>
+  <li>Drives all types of cars</li>
+  <li>Knows Hyderabad roads well</li>
+  <li>Speaks Telugu and English</li>
+  <li>Polite, on time and careful with your car</li>
+ </ul>
+</div></section>
+
+<style>
+#book{padding:56px 0}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{font:16px Inter,sans-serif;min-height:46px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+form .full{grid-column:1/-1}
+form button{background:#25d366;color:#0b1326}
+#formNote{margin:0;font-size:14px}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="book"><div class="wrap">
+ <h2>Book Babu</h2>
+ <p style="margin-top:-8px;margin-bottom:20px">Fill this in and it opens WhatsApp with your booking message ready to send.</p>
+ <form id="bookForm">
+  <label>Your name<input id="fName" required autocomplete="name"></label>
+  <label>Date<input id="fDate" type="date" required></label>
+  <label>Pickup area<input id="fPick" required placeholder="e.g. Kukatpally"></label>
+  <label>Trip type<select id="fType"><option>Local trip</option><option>Full day</option><option>Outstation</option><option>Airport drop</option><option>Monthly driver</option></select></label>
+  <button class="btn full" type="submit">Send booking on WhatsApp</button>
+  <p id="formNote" class="full"></p>
+ </form>
+</div></section>
+
+<style>
+footer{background:var(--blue);color:#fff;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer><div class="wrap"><b style="font-family:Archivo">Ankit Reddy Driver Services</b><span>Driver: Babu · Hyderabad</span><span id="footNum"></span></div></footer>
+
+<script>
+{
+// Add the phone number here, with country code, digits only. Example: 919876543210
+const PHONE = "919963244542";
+
+const svcs=[
+ ["Local city trips","Shopping, hospital visits, office or functions anywhere in Hyderabad.","M4 20h16M6 20V9l6-5 6 5v11"],
+ ["Outstation trips","Long drives to other cities and towns in your own car.","M3 12h18M15 6l6 6-6 6"],
+ ["Airport drops","Reach Shamshabad airport on time, and get picked up when you return.","M2 16l20-6-2-3-7 2-5-6-2 1 3 7-5 2-2-2-1 1z"],
+ ["Full day or monthly","Hire a driver for a whole day or as your regular monthly driver.","M4 5h16v15H4zM4 10h16M9 3v4M15 3v4"],
+ ["Night driving","Late functions or night travel, so you get home safely.","M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"],
+ ["Events and weddings","Drive your family car to weddings, parties and family events.","M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"]
+];
+document.getElementById('svcGrid').innerHTML=svcs.map(([t,d,p])=>`<div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="#e63946" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${p}"/></svg><h3>${t}</h3><div>${d}</div></div>`).join('');
+
+const call=document.getElementById('callBtn'),wa=document.getElementById('waBtn'),note=document.getElementById('formNote');
+const show=PHONE?'+'+PHONE:'Phone number coming soon';
+document.getElementById('numText').textContent=PHONE?'Call or WhatsApp: '+show:show;
+document.getElementById('footNum').textContent=show;
+if(PHONE){call.href='tel:+'+PHONE;wa.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent('Hello Babu, I want to book a driver.');}
+else{[call,wa].forEach(b=>b.addEventListener('click',e=>{e.preventDefault();note.textContent='The phone number will be added soon.';location.hash='book'}));}
+
+document.getElementById('bookForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value;
+ const msg=`Hello Babu, I want to book a driver.\nName: ${v('fName')}\nDate: ${v('fDate')}\nPickup: ${v('fPick')}\nTrip: ${v('fType')}`;
+ if(!PHONE){note.textContent='The phone number will be added soon. Please try again later.';return;}
+ note.innerHTML='';const a=document.createElement('a');a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);a.textContent='Open WhatsApp to send your booking';a.target='_blank';a.rel='noopener';note.appendChild(a);a.click();
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
